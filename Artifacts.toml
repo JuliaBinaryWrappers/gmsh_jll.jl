@@ -1,174 +1,174 @@
 [[gmsh]]
 arch = "aarch64"
-git-tree-sha1 = "5b2f0f9f7841a3482119552ac2f14199f0dd8d46"
+git-tree-sha1 = "6f8eee3bdce88a0207e052d02cc196393ff8200e"
 os = "macos"
 
     [[gmsh.download]]
-    sha256 = "d194223b399bb9c329e1e724633f87facaa43e1c7ee121af40813ada13bc25b5"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.aarch64-apple-darwin.tar.gz"
+    sha256 = "9443b7868ccd1ecd9387b964d39f03d2f1d58961e4d96ba1fb9597a81aa406e5"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.aarch64-apple-darwin.tar.gz"
 [[gmsh]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "30d0899d199b58c027239e439d2ea1fb08facd25"
+git-tree-sha1 = "b882d74221ca4c8ee37abb9629c78dadecd6c554"
 libc = "glibc"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "80c7523b8c7f8026288290c8475b2985bb755f28337a6037b3edecccd733137a"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "77282f409f810a080c16f2d6cdfa1a09bb3ed6c07754358250c908572ffa5433"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.aarch64-linux-gnu-cxx11.tar.gz"
 [[gmsh]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "190ff7f12025fc6b1a9cb920a627d94a94d9cc40"
+git-tree-sha1 = "e4e37b29799b894f9d160390ce7e7d50d996d71f"
 libc = "musl"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "86ae97c42d08c6722c40f629fade270b11a94716733ac63d56a0ae928b066ab0"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "94183a71ce6178ae97c25b1edc7995f0075c8d6f37f5a9f19097c2791853f4f8"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.aarch64-linux-musl-cxx11.tar.gz"
 [[gmsh]]
 arch = "aarch64"
-git-tree-sha1 = "9df13b54819ae3974310313be9838a86fb0ec03a"
+git-tree-sha1 = "7d3bdceba8855e36519e054ff97a14301eb2c9d6"
 os = "freebsd"
 
     [[gmsh.download]]
-    sha256 = "e987b90d26139443de3174a947fc7aa3bd9d8055d492d5506fa9e2459a184d2a"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "2c5c2cf605c0bb2cae9c694836c3c7f67500c9b464dba655558f0829c53944e9"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.aarch64-unknown-freebsd.tar.gz"
 [[gmsh]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "804fb21067eb1148bbfc1c87c875ed7905226982"
+git-tree-sha1 = "af0e73fdb2f3b03b75aec083cbcaf59b320be206"
 libc = "glibc"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "58dd862150bce875d4d6288ef361514c743c1e76517f409b337af89e46f5d69c"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "2083030c213f76fdbd50eb3128dc1c524b8370bc43cbbe16733adae0265ec651"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[gmsh]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e1fc8d77e5af604e2767fc7ae5f8c72b4aee7f9a"
+git-tree-sha1 = "333230c53010fbca6adad5d3e996a93d3bac547b"
 libc = "musl"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "25627439b742865502507c9e17b1afd6d96662fe8aff421ec2b8f2dbdeb59d62"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "b926a68efdba3a026d43d715c88c56b126d68cf0473bc6e1d7bfe28b6f659a8e"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[gmsh]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "eb59a8248c9ed457f552b21e6adfb15b3dac82dd"
+git-tree-sha1 = "84013dcc5f5dacd93f501784c1d2686321b9c62d"
 libc = "glibc"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "e81ee922d1ed8dd2b12e07e8dc18f2fbf887213858f994a44687c9cd4ff274da"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "803c0147fe580ac01e4973961df1929b61c1134fdc79b553c7aceb27ff046953"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[gmsh]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8bed706f7051ffd341c8c533a898385871497c2c"
+git-tree-sha1 = "5da70347589094885d802fc1d4dc97ec0b21e12f"
 libc = "musl"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "c507efece84cebb455bc7028cbbef5cca598338743187cd1bd76c4f58114038f"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "f57afcac3524e1c4c96f466eac47c17067ea60fa9e3dc3b47aa4c648f9eb561f"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[gmsh]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8c37c9624f57c670d9234b0d35e142d9d0724a3c"
+git-tree-sha1 = "ffa3b85fb13fe958fb891c38aa627bc1783f1045"
 libc = "glibc"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "b48190e3119e4191e907b7308d0e23fc9e6cd1f22c2c973ed88e2392d33dbdfc"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "b0b7a566057f7506704772bc255c8a1978d8a59a068c9da40095305509419b52"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.i686-linux-gnu-cxx11.tar.gz"
 [[gmsh]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e9f2c07488320afc8b04f93c9565df95ff6dba14"
+git-tree-sha1 = "5fb9a108f0592a2e2127deb31bae6576b2ae1e24"
 libc = "musl"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "20bd5e760ccb2c87a3ee185082db159c54e1cba28fdd346e9ceac6da130d430d"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "56fddec9f787b6eaab28b4db9d0ef2b375fe7b122746e86e9b1a7cb4692c9172"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.i686-linux-musl-cxx11.tar.gz"
 [[gmsh]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e28287e829849d004192dfbcc47ff4554a17e2bf"
+git-tree-sha1 = "86dd488208d01be70bc86851d64f75487d6e3624"
 os = "windows"
 
     [[gmsh.download]]
-    sha256 = "c3b918de881254287b3cf223f5a962ea20784f2a18674009bdae8d24b0131ca1"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "c0967580d799ed0a6b4d27768c95980a7af2ea9a8bae247d85eeaba0ee6848e1"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.i686-w64-mingw32-cxx11.tar.gz"
 [[gmsh]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "cf84f3f390221c33ade6f64e92d70db040a9bfb8"
+git-tree-sha1 = "a4ae0a108a2b1e52c9712e572a49346c0c860ee7"
 libc = "glibc"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "539abbb33d385f4f4e6a0b95e16cdcb3fcb2fa7443e7b67d129e6e8ef4f03166"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "c1790f1d97e2915fc706119a33d8f66e2542184a9335df19da18a9f67f86839d"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[gmsh]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4192a7fd83cd9e513a31e0e6393ef7d3b9759999"
+git-tree-sha1 = "d842c79e7175cc1af850fffda82372cd7bf5bc30"
 libc = "glibc"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "a953a5269a42cdadde8125e2aa782db1156789b883a549172831c2ff5dad1a9e"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "53daa5ce8e55872b3e732ee253aad599e432bede2449abd6d830bd97086fc01e"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.riscv64-linux-gnu-cxx11.tar.gz"
 [[gmsh]]
 arch = "x86_64"
-git-tree-sha1 = "1db76d5f2cf365b1ad615670503b9e54151a650d"
+git-tree-sha1 = "d439d7576b1273a9efa95070a34b3ece72f72462"
 os = "macos"
 
     [[gmsh.download]]
-    sha256 = "222c3cb6336b8d0986c4f621df3d4218c44363d2cd043dd43ec6a5fdb3724c83"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.x86_64-apple-darwin.tar.gz"
+    sha256 = "8462174b6e80a55044fdf3dc1321ffef1cc6e80471605df7f962451115a7f76a"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.x86_64-apple-darwin.tar.gz"
 [[gmsh]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1d1547fa94d63b337b1f4d1df1c6b90ce45c5de5"
+git-tree-sha1 = "4736e4afffa4b4a53aafeed3a2663436d63e369a"
 libc = "glibc"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "d7586bf69844d7530ac02c720bf192602fdba200211ca668decb6eccb0d77576"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "27726f744db84d61578e7e3057c6de5e0a489a611fd7cc021984cb80ed66ec92"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.x86_64-linux-gnu-cxx11.tar.gz"
 [[gmsh]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6df8fd5235ec10744438a0bd011a0846b7ed3e66"
+git-tree-sha1 = "2f58b30bc260cb7f2305d41b049a01f94830299d"
 libc = "musl"
 os = "linux"
 
     [[gmsh.download]]
-    sha256 = "fe1efc6ce430d6dbbc22a65ee157f1f77d6d6e4826046f6198966adea9627f4a"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "b3320049867dbb43e143aaf0afa2cfee78cdc6f7034f9815de324086f3e7586d"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.x86_64-linux-musl-cxx11.tar.gz"
 [[gmsh]]
 arch = "x86_64"
-git-tree-sha1 = "d3e11715284dbe5fb83c38a7af1227830d714bab"
+git-tree-sha1 = "f0dbf0b5485983ab86aa3afc220e899db763f472"
 os = "freebsd"
 
     [[gmsh.download]]
-    sha256 = "0de7cb30c67cee00f75128711861e5e8776e5d48d21899db26dacbe76626d318"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "993725973a41c82fcae0fe2a5f0c5e44eedc6c380ed758671ac931fb8dabf769"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.x86_64-unknown-freebsd.tar.gz"
 [[gmsh]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "43ebd354b5b68840aa2e2061f5377ade3fa9ca6f"
+git-tree-sha1 = "b1486ed8de412590c594b0323a4ce08ddf57d342"
 os = "windows"
 
     [[gmsh.download]]
-    sha256 = "2b2207ad5e843a80997c667533812ab143283a6343d04323e3b53c7d9863b5f3"
-    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v4.15.4+0/gmsh.v4.15.4.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "3b95c0a651b539e2753bc99b0ba14ef3d091a93a490b4e0faaafb43c992e6687"
+    url = "https://github.com/JuliaBinaryWrappers/gmsh_jll.jl/releases/download/gmsh-v5.0.0+0/gmsh.v5.0.0.x86_64-w64-mingw32-cxx11.tar.gz"
